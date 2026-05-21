@@ -2,7 +2,7 @@
 
 **Last updated: May 21, 2026**
 
-These Terms of Service ("Terms") govern your access to and use of Block Blast Offline ("the App"), a mobile game developed and published by SM Games ("the Developer", "we", "us", or "our") as an independent solo developer based in India.
+These Terms of Service ("Terms") govern your access to and use of Block Puzzle Offline ("the App"), a mobile game developed and published by SM Games ("the Developer", "we", "us", or "our") as an independent solo developer based in India.
 
 By downloading, installing, or using the App, you agree to be bound by these Terms. If you do not agree, please do not use the App.
 
@@ -23,7 +23,7 @@ This license does not give you any rights to:
 
 All content in the App — including but not limited to source code, graphics, art assets, sound effects, design, and game mechanics — is owned by the Developer or its licensors. The App is protected by copyright and other intellectual property laws.
 
-"Block Blast Offline" and the App's logo are trademarks of the Developer. Other product names, brand names, or trademarks mentioned in the App (such as Google AdMob, Google Play, Android) belong to their respective owners and are used only for descriptive or compatibility purposes.
+"Block Puzzle Offline" and the App's logo are trademarks of the Developer. Other product names, brand names, or trademarks mentioned in the App (such as Google AdMob, Google Play, Android) belong to their respective owners and are used only for descriptive or compatibility purposes.
 
 ## 3. In-App Advertisements
 
@@ -104,4 +104,4 @@ If you have any questions about these Terms, please contact us at:
 
 ---
 
-*Block Blast Offline is an independent project. It is not affiliated with, endorsed by, or sponsored by Google LLC, Apple Inc., or any other company.*
+*Block Puzzle Offline is an independent project. It is not affiliated with, endorsed by, or sponsored by Google LLC, Apple Inc., or any other company.*
