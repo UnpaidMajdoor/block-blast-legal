@@ -2,14 +2,14 @@
 
 **Last updated: May 21, 2026**
 
-This Privacy Policy describes how Block Blast Offline ("the App", "we", "us", or "our") handles information when you use our mobile application. The App is operated by SM Games ("the Developer") as an independent solo developer based in India.
+This Privacy Policy describes how Block Puzzle Offline ("the App", "we", "us", or "our") handles information when you use our mobile application. The App is operated by SM Games ("the Developer") as an independent solo developer based in India.
 
-By downloading, installing, or using Block Blast Offline, you agree to the terms of this Privacy Policy. If you do not agree, please do not use the App.
+By downloading, installing, or using Block Puzzle Offline, you agree to the terms of this Privacy Policy. If you do not agree, please do not use the App.
 
 ## 1. Information We Collect
 
 ### 1.1 Information We Do NOT Collect
-Block Blast Offline does not collect, store, or transmit any personally identifiable information about you. Specifically, we do not collect:
+Block Puzzle Offline does not collect, store, or transmit any personally identifiable information about you. Specifically, we do not collect:
 
 - Your name, email address, phone number, or postal address
 - Your location data
@@ -54,7 +54,7 @@ The App does not function differently if you opt out of ad personalization. Rewa
 
 ## 3. Children's Privacy
 
-Block Blast Offline is rated for all ages and does not specifically target children under 13. However, because the App integrates AdMob, the App is configured to request only non-personalized ads when served to users in regions with applicable child privacy laws (such as the United States under COPPA and the European Union under GDPR-K). We do not knowingly collect personal information from children. If you believe we have inadvertently collected information from a child, please contact us at the email below and we will take prompt steps to address it.
+Block Puzzle Offline is rated for all ages and does not specifically target children under 13. However, because the App integrates AdMob, the App is configured to request only non-personalized ads when served to users in regions with applicable child privacy laws (such as the United States under COPPA and the European Union under GDPR-K). We do not knowingly collect personal information from children. If you believe we have inadvertently collected information from a child, please contact us at the email below and we will take prompt steps to address it.
 
 ## 4. Data Security
 
@@ -80,4 +80,4 @@ We aim to respond within 7 business days.
 
 ---
 
-*Block Blast Offline is an independent project. It is not affiliated with, endorsed by, or sponsored by Google LLC or any other company.*
+*Block Puzzle Offline is an independent project. It is not affiliated with, endorsed by, or sponsored by Google LLC or any other company.*
